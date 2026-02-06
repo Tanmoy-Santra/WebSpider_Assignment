@@ -1,0 +1,164 @@
+.announcements {
+  padding: 80px 24px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* HEADER */
+.ann-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.ann-header h2 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.ann-header p {
+  color: #555;
+  font-size: 15px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+}
+.nav-buttons :hover{
+   
+    transition: background 0.3s ease;
+    background:#c1121f;
+    color: white;
+}
+.nav-buttons button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+
+.filters {
+  margin: 32px 0;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filters button {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+
+
+.filters .active {
+  background: black;
+  color: white;
+}
+
+
+.slider {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 16px;
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+
+.card {
+  min-width: 260px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 20px;
+  background: white;
+  flex-shrink: 0;
+}
+
+.date-box {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+  margin-bottom: 16px;
+  
+}
+
+.date-box:hover{
+    transition: background 0.3s ease;
+    background:#c1121f;
+    color: white;
+}
+.date-box span:hover{
+    color: white;
+}
+
+.month {
+  font-size: 14px;
+  color: #333;
+}
+
+.day {
+  display: block;
+  font-size: 36px;
+  font-weight: 700;
+  color: #c1121f;
+}
+
+.title {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* VIEW ALL */
+.view-all {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.view-all button {
+  background: #c1121f;
+  transition: background 0.3s ease;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+
+
+.view-all button:hover {
+  background: #ef4444;
+}
+
+
+@media (max-width: 768px) {
+  .ann-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ann-header h2 {
+    font-size: 28px;
+  }
+
+  .card {
+    min-width: 220px;
+  }
+}

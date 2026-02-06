@@ -1,0 +1,147 @@
+
+.publications {
+  position: relative;
+  width: 100%;
+  padding: 100px 0;
+  background: black;
+  color: white;
+  overflow: hidden;
+}
+
+.publications-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top, #222 0%, #000 70%);
+  opacity: 0.9;
+  z-index: 1;
+}
+
+.publications-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+
+.pub-heading {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.pub-heading h1 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.pub-heading p {
+  color: #ccc;
+}
+
+
+.pub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+
+.pub-card {
+  position: relative;
+  height: 420px;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.pub-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.pub-card:hover .pub-image {
+  transform: scale(1.1);
+}
+
+/* Overlays */
+.overlay-dark {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.overlay-red {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    #b91c1c,
+    rgba(220, 38, 38, 0.8),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.pub-card:hover .overlay-red {
+  opacity: 1;
+}
+
+/* Icon */
+.overlay-icon {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  opacity: 0;
+  transform: scale(0.75);
+  transition: all 0.3s ease;
+}
+
+.pub-card:hover .overlay-icon {
+  opacity: 1;
+  transform: scale(1);
+}
+
+
+.pub-text {
+  position: absolute;
+  bottom: 32px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  z-index: 3;
+}
+
+.pub-text h3 {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+
+@media (max-width: 1024px) {
+  .pub-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .pub-heading h1 {
+    font-size: 34px;
+  }
+
+  .pub-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pub-card {
+    height: 360px;
+  }
+}

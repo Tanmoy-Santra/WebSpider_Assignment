@@ -1,0 +1,122 @@
+.moments {
+  text-align: center;
+  padding: 80px 20px;
+  background: #fff;
+}
+
+.moments h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.moments p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 50px;
+}
+
+.tabs button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.tabs .active {
+  background: black;
+  color: white;
+  border-color: black;
+}
+
+
+.slider {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.track {
+  position: relative;
+  height: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.slide {
+  position: absolute;
+  width: 280px;
+  height: 300px;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+  background: #000;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+
+.cta {
+  margin-top: 40px;
+  background: #c8102e;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .track {
+    height: 260px;
+  }
+
+  .slide {
+    width: 220px;
+    height: 240px;
+  }
+}
